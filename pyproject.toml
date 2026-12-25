@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fz44-calculators-tenderopora"
+version = "0.1.0"
+description = "Pure-Python calculators for Russian public procurement under Federal Law No. 44-FZ (penalties, OIK, PP 783 write-offs, profitability)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Mikhail Kremnev (TenderOpora)", email = "info@tenderopora.ru" }]
+keywords = ["44-fz", "public-procurement", "goszakupki", "russia", "fas", "rnp", "calculator"]
+
+[project.urls]
+Homepage = "https://tenderopora.ru/kalkulyatory"
+"AI Audit" = "https://tenderopora.ru/ai"
+"Open Research" = "https://tenderopora.ru/issledovaniya"
+ORCID = "https://orcid.org/0009-0001-5687-8221"
