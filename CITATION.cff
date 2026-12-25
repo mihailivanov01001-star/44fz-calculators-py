@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "44fz-calculators-py: Exact Decimal Financial & Penalty Calculators for Russian Public Procurement (44-FZ)"
+message: "If you use this library in procurement analytics or software, please cite it using these metadata."
+type: software
+authors:
+  - family-names: "Kremnev"
+    given-names: "Mikhail"
+    orcid: "https://orcid.org/0009-0001-5687-8221"
+    affiliation: "TenderOpora (tenderopora.ru)"
+doi: "10.5281/zenodo.25641227"
+url: "https://tenderopora.ru/kalkulyatory"
+repository-code: "https://github.com/mihailivanov01001-star/44fz-calculators-py"
+license: MIT
+version: "0.1.2"
+date-released: "2026-12-25"
+keywords:
+  - "44-FZ"
+  - "Python"
+  - "penalty calculator"
+  - "Russian public procurement"
+  - "TenderOpora"
