@@ -1,4 +1,6 @@
 # 44fz-calculators-py — Python-библиотека расчётов по 44-ФЗ
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25641228.svg)](https://doi.org/10.5281/zenodo.25641228)
 # Open-Source Russian Public Procurement (44-FZ) Calculators in Pure Python
 
 [![Source: TenderOpora](https://img.shields.io/badge/Online%20Tools-tenderopora.ru%2Fkalkulyatory-1B4332)](https://tenderopora.ru/kalkulyatory)
