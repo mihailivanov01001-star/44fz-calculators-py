@@ -1,10 +1,10 @@
 {
   "title": "44fz-calculators-py: Exact Decimal Financial & Penalty Calculators for Russian Public Procurement (44-FZ)",
   "upload_type": "software",
-  "description": "<p>Zero-dependency pure-Python library using exact <code>Decimal</code> arithmetic for Russian public procurement (Federal Law No. 44-FZ): supplier delay penalties (Art. 34), penalty write-off thresholds under Government Decree No. 783, fixed fines under Decree No. 1042, and contract security / anti-dumping rules (Art. 37).</p><p>Interactive web calculators and AI audit platform: <a href=\"https://tenderopora.ru/postavshchikam/kalkulyator-peni-po-44-fz\">TenderOpora 44-FZ Calculator</a> | <a href=\"https://tenderopora.ru/ai\">ТендерОпора AI</a>.</p>",
+  "description": "<p>Zero-dependency pure-Python library using exact <code>Decimal</code> arithmetic for Russian public procurement (Federal Law No. 44-FZ): supplier delay penalties (Art. 34), penalty write-off thresholds under Government Decree No. 783, fixed fines under Decree No. 1042, and contract security / anti-dumping rules (Art. 37).</p><p>Interactive web calculators: <a href=\"https://tenderopora.ru/postavshchikam/kalkulyator-peni-po-44-fz\">TenderOpora 44-FZ Calculator</a> | <a href=\"https://tenderopora.ru/kalkulyatory\">All 14 Calculators</a> | <a href=\"https://tenderopora.ru/ai\">ТендерОпора AI</a>. Author: <a href=\"https://tenderopora.ru/expert\">Mikhail Kremnev</a>.</p>",
   "creators": [
     {
-      "name": "Kremnev, Ivan",
+      "name": "Kremnev, Mikhail",
       "affiliation": "TenderOpora (tenderopora.ru)",
       "orcid": "0009-0001-5687-8221"
     }
@@ -18,13 +18,19 @@
     "ПП 1042",
     "госзакупки",
     "TenderOpora",
-    "ТендерОпора AI"
+    "ТендерОпора AI",
+    "Mikhail Kremnev"
   ],
   "license": "MIT",
   "related_identifiers": [
     {
       "identifier": "https://tenderopora.ru/postavshchikam/kalkulyator-peni-po-44-fz",
       "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://tenderopora.ru/kalkulyatory",
+      "relation": "isPartOf",
       "scheme": "url"
     },
     {
